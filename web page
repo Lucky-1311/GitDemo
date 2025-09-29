@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+<meta charset="utf-8 />
+<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+<title> My First Web Page </title>
+</head>
+<body>
+
+<h1> Data security</h1>
+<hr />
+<P><i>From Wikipedia, the free encyclopedia</i></p>
+<P>Not to be confused with Data privacy.</P>
+<P> <b>Data security</b> or <b>data protection</b> means protecting digital data,
+    such as those in a database, from<br>
+	destructive forces and from the unwanted actions of unauthorized users,<sup>[1]</sup>
+    such as a cyberattack or a data breach.<sup>[2]</sup>
+	<br>
+	<br>
+	<h1><b>Technologies<b></h1>
+	<hr />
+	<h1><b>Disk encryption</b></h1>
+	
+	<img
+align="right"
+src="C:\Lucky\My Tools\Web devlopment\HTML\images 1 Data securty testing.jpg"alt="Image1"
+width="650px"
+height="300px"
+/>
+	
+	<p>Main article: Disk encryption</p>
+	<p>Disk encryption refers to encryption technology that encrypts data on a hard disk drive. 
+       Disk encryption typically takes form in either software (see disk encryption software) or hardware (see disk encryption hardware) which can be used together. 
+	   Disk encryption is often referred to as on-the-fly encryption (OTFE) or transparent encryption.</p>
+	   
+	   <h3>Software versus hardware-based mechanisms for protecting data<h3>
+	  	<p> Software-based security solutions encrypt the data to protect it from theft. However, a malicious program or a hacker could corrupt the data to make it unrecoverable, making the system unusable. Hardware-based security solutions prevent read and write access to data, which provides very strong protection against tampering and unauthorized access.
+<br />
+<br />
+Hardware-based security or assisted computer security offers an alternative to software-only computer security. 
+Security tokens such as those using PKCS#11 or a mobile phone may be more secure due to the physical access required in order to be compromised.[3] Access is enabled only when the token is connected and the correct PIN is entered (see two-factor authentication). However, dongles can be used by anyone who can gain physical access to it. Newer technologies in hardware-based security solve this problem by offering full proof of security for data.<sup>[4]</sup>
+<br /> 
+<br />
+Working off hardware-based security: A hardware device allows a user to log in, log out and set different levels through manual actions. Many devices use biometric technology to prevent malicious users from logging in, logging out, and changing privilege levels. The current state of a user of the device is read by controllers in peripheral devices such as hard disks. Illegal access by a malicious user or a malicious program is interrupted based on the current state of a user by hard disk and DVD controllers making illegal access to data impossible. Hardware-based access control is more secure than the protection provided by the operating systems as operating systems are vulnerable to malicious attacks by viruses and hackers. 
+The data on hard disks can be corrupted after malicious access is obtained. 
+With hardware-based protection, the software cannot manipulate the user privilege levels. A hacker or a malicious program cannot gain access to secure data protected by hardware or perform unauthorized privileged operations. 
+This assumption is broken only if the hardware itself is malicious or contains a backdoor.<sup>[5]</sup> 
+The hardware protects the operating system image and file system privileges from being tampered with. Therefore, 
+a completely secure system can be created using a combination of hardware-based security and secure system administration policies.</p>
+</body>
+</html> 
+
+
